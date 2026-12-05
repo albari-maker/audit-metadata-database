@@ -1,0 +1,35 @@
+AUDIT v3.23 - EDITOR DATABASE AUDIT
+==================================
+
+FITUR
+1. Tambah atau ubah nama, deskripsi, acuan, PIC, kategori, dan warna jenis audit.
+2. Tambah atau ubah klausul/sub-proses: kode, nama, kelompok, penjelasan, pertanyaan, evidence, PIC, Peran HC, dan kata kunci.
+3. Tambah atau ubah elemen rinci di dalam klausul: kode, judul, ekspektasi, pertanyaan auditor, evidence, dan Peran HC tersendiri.
+4. Hapus jenis audit, klausul, atau elemen melalui konfirmasi.
+
+PEMASANGAN PERTAMA
+1. Ekstrak file ZIP lengkap.
+2. Upload seluruh file hasil ekstraksi ke root branch main repository GitHub Pages.
+3. Setelah deployment selesai, buka:
+   https://albari-maker.github.io/audit-metadata-database/?editor=1#jelajahi
+4. Klik tombol 'Editor Database Audit' di kanan bawah.
+
+MENGEDIT
+- Jenis Audit: pilih 'Jenis audit baru' atau jenis audit yang sudah ada. Isi kode unik, nama, deskripsi, dan informasi lainnya. Klik Simpan.
+- Klausul / Sub-proses: pilih jenis audit, lalu buat klausul baru atau pilih klausul lama. Isi kode, nama, kelompok, penjelasan, pertanyaan, dan evidence (satu per baris). Klik Simpan.
+- Elemen Rinci: pilih audit, klausul induk, lalu pilih/buat elemen dengan ekspektasi, pertanyaan auditor, evidence, dan Peran HC. Klik Simpan.
+- Halaman akan dimuat ulang setelah disimpan agar sidebar, filter, serta pencarian menggunakan data terbaru. Buka lagi Editor Database Audit untuk mengedit tahap berikutnya.
+
+MENERBITKAN PERUBAHAN
+1. Setelah selesai mengedit, buka Editor Database Audit.
+2. Klik 'Unduh File Database Audit'.
+3. Unggah file audit-custom-data.js tersebut ke folder utama repository GitHub dan timpa file dengan nama yang sama.
+4. Commit changes. Setelah deploy, muat ulang halaman dengan Ctrl+Shift+R.
+5. Jika berikutnya membuat perubahan lagi, editor akan memadukan perubahan yang sudah terpublikasi dan perubahan baru sebelum ekspor.
+
+CATATAN
+- Mode Editor hanya tampak ketika URL memuat ?editor=1. Mode ini bukan sistem login.
+- Siapa pun yang bisa membuka URL editor dapat membuat pratinjau di browsernya sendiri, tetapi tidak bisa mengubah repository tanpa izin GitHub.
+- Data yang belum diekspor disimpan hanya dalam localStorage browser editor.
+- Hindari mencantumkan data pekerja, tautan folder internal, atau dokumen rahasia pada repository GitHub Pages yang bersifat publik.
+- Revisi klausul tidak menggantikan validasi terhadap standar atau protokol resmi yang berlaku.

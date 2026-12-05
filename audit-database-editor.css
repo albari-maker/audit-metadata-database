@@ -1,0 +1,30 @@
+.audit-db-launch{position:fixed;right:18px;bottom:18px;z-index:1000;border:0;border-radius:14px;padding:13px 18px;background:#076cb7;color:#fff;font-weight:800;box-shadow:0 9px 26px #0b293a44;cursor:pointer}
+.audit-db-dialog{border:0;border-radius:18px;width:min(850px,calc(100vw - 26px));max-height:min(92vh,920px);padding:0;box-shadow:0 24px 70px #081b2c88;color:#183e4b;font:inherit}
+.audit-db-dialog::backdrop{background:#071927ad}
+.audit-db-dialog *{box-sizing:border-box}
+.audit-db-head{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;background:#0b293a;color:white;gap:15px}
+.audit-db-head h2{font-size:21px;margin:0;color:white}
+.audit-db-head p{font-size:13px;color:#d4e4ed;margin:4px 0 0}
+.audit-db-close{border:1px solid #ffffff5f;background:none;border-radius:8px;color:white;font-size:23px;cursor:pointer;width:40px;height:40px}
+.audit-db-inside{overflow:auto;max-height:calc(92vh - 88px);padding:20px 24px 26px}
+.audit-db-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.audit-db-tabs button{border:1px solid #cbdbe5;border-radius:8px;background:white;padding:11px 16px;color:#154460;font-weight:750;cursor:pointer}
+.audit-db-tabs button[aria-selected="true"]{background:#0d6db7;color:white;border-color:#0d6db7}
+.audit-db-panel[hidden]{display:none}
+.audit-db-panel h3{font-size:17px;margin:8px 0 14px}
+.audit-db-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.audit-db-fields label,.audit-db-choose{font-size:13px;color:#385664;font-weight:750;display:flex;flex-direction:column;gap:5px}
+.audit-db-fields input,.audit-db-fields textarea,.audit-db-fields select,.audit-db-choose select{font:inherit;font-size:14px;color:#183e4b;border:1px solid #cbdbe5;border-radius:9px;padding:10px;width:100%;background:#fff}
+.audit-db-fields textarea{resize:vertical;min-height:80px}
+.audit-db-wide{grid-column:1/-1}
+.audit-db-choose{margin:0 0 18px}
+.audit-db-choose select{max-width:none}
+.audit-db-actions{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 0}
+.audit-db-actions button{border:1px solid #b8d4e4;border-radius:9px;background:white;color:#0c5789;padding:10px 13px;font-weight:750;cursor:pointer}
+.audit-db-actions .audit-db-save,.audit-db-publish{background:#0d6db7!important;color:#fff!important;border-color:#0d6db7!important}
+.audit-db-actions .audit-db-danger{color:#b91c1c;border-color:#fecaca}
+.audit-db-status{padding:10px 12px;border-radius:8px;background:#eff7fc;font-size:13px;margin-top:15px;line-height:1.6}
+.audit-db-help{color:#587487;font-size:13px;line-height:1.65;margin-bottom:15px}
+.audit-db-foot{border-top:1px solid #e0e9f1;padding-top:16px;margin-top:20px}
+.audit-db-foot strong{display:block;margin-bottom:5px}
+@media(max-width:600px){.audit-db-fields{grid-template-columns:1fr}.audit-db-inside{padding:14px}.audit-db-head{padding:14px}.audit-db-launch{bottom:11px;right:10px}}
