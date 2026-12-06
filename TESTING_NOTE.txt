@@ -1,0 +1,6 @@
+Audit v3.24
+- Formulir Cepat: tambah jenis audit, beberapa klausul, elemen rinci, dan evidence sekaligus.
+- Mode Editor: ?editor=1#jelajahi
+- Simpan mencatat perubahan dalam penyimpanan lokal browser. Untuk menerbitkan, unduh audit-custom-data.js dan unggah ke folder utama repository GitHub.
+- Fitur editor lama tetap tersedia pada tab Jenis Audit / Klausul / Elemen Rinci.
+- Jangan menaruh tautan evidence ke dokumen rahasia pada website publik.
